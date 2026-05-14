@@ -1,0 +1,10 @@
+adafruit-blinka
+adafruit-circuitpython-rgb-display
+Flask
+numpy
+opencv-python
+picamera2
+Pillow
+pyzbar
+qrcode
+RPi.GPIO

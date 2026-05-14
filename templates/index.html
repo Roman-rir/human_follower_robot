@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QR Scan Log</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem auto;
+            max-width: 760px;
+            padding: 0 1rem;
+            color: #1f2937;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border-bottom: 1px solid #d1d5db;
+            padding: 0.75rem;
+            text-align: left;
+        }
+
+        th {
+            background: #f3f4f6;
+        }
+
+        .empty {
+            color: #6b7280;
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>QR Scan Log</h1>
+    {% if data %}
+    <table>
+        <thead>
+            <tr>
+                <th>QR Data</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for value, timestamp in data %}
+            <tr>
+                <td>{{ value }}</td>
+                <td>{{ timestamp }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p class="empty">No QR codes scanned yet.</p>
+    {% endif %}
+</body>
+</html>

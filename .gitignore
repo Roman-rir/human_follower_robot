@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+Database.csv
+*.log
+/Project report Robotics(1).pdf
